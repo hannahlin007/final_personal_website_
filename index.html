@@ -1,1 +1,585 @@
-<h1>Hello World Wide Web!</h1>
+<!DOCTYPE html>
+<html lang="en-CA">
+  <head>
+    <meta charset="UTF-8">
+    <title>Hannah Lin - Personal Website </title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Lora:ital,wght@0,400..700;1,400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+
+    <style>
+      html {
+        background-color: #4a4a4a;
+        font-size: 16px;
+      }
+
+      body {
+        margin: 0;
+        padding: 40px;
+        font-family: "Lora", serif;
+        color: black;
+      }
+
+      #main {
+        width: 1200px;
+        margin: 0 auto;
+        background-color: #f6f5f0;
+        padding-top: 40px;
+        padding-bottom: 40px;
+      }
+
+
+
+
+      img {
+        max-width: 100%;
+        display: block;
+
+
+      }
+
+      nav {
+        width: 100%;
+        padding: 0;
+        text-align: right;
+        margin-bottom: 40px;
+      }
+
+      ul {
+        list-style: none;
+        font-family: "Montserrat", sans-serif;
+        font-size: 1em;
+        text-transform: uppercase;
+        margin: 0;
+        padding-right: 40px;
+
+      }
+
+      li {
+        display: inline-block;
+        margin-right: 20px;
+
+      }
+
+
+
+
+
+      ul li a:link {
+        color: black;
+        text-decoration: none;
+      }
+
+      ul li a:visited {
+        color: #555;
+      }
+
+      ul li a:hover {
+        text-decoration: underline;
+      }
+
+      ul li a:active {
+        color: red;
+      }
+
+
+
+      .label {
+        font-family: "Montserrat", sans-serif;
+        font-size: 0.75em;
+        letter-spacing: 1px;
+        text-transform: uppercase;
+        color: #666;
+        display: block;
+        margin-bottom: 10px;
+      }
+
+      .caption {
+        font-family: "Montserrat", sans-serif;
+        font-size: 0.7em;
+        text-transform: uppercase;
+        color: #888;
+        display: block;
+        margin-top: 10px;
+      }
+
+      hr {
+        border: 0;
+        border-top: 1px solid #ccc;
+        margin: 40px 40px;
+        clear: both;
+      }
+
+      .grid-2 {
+        display: grid;
+        grid-template-columns: 50% 50%;
+        gap: 20px;
+        margin-left: 40px;
+        margin-right: 40px;
+        margin-bottom: 40px;
+      }
+
+      .grid-3 {
+        display: grid;
+        grid-template-columns: 30% 30% 30%;
+        gap: 10px;
+        margin-left: 40px;
+        margin-right: 40px;
+        margin-bottom: 40px;
+
+
+
+      }
+
+      .grid-5 {
+        display: grid;
+        grid-template-columns: 20% 20% 20% 20% 20%;
+        gap: 10px;
+        margin-left: 40px;
+        margin-right: 40px;
+        margin-bottom: 40px;
+      }
+
+
+
+      .intro-text {
+        text-align: center;
+        font-size: 1.2em;
+        line-height: 1.6;
+        margin-left: 60px;
+        margin-right: 50px;
+        margin-bottom: 40px;
+      }
+
+      .main-title {
+        font-family: "Archivo Black", sans-serif;
+        font-size: 10em;
+        text-align: center;
+        line-height: 1;
+        margin-top: 0;
+        margin-bottom: 40px;
+        letter-spacing: -3px;
+      }
+
+
+
+      .home-image {
+        width: 1120px;
+        height: 400px;
+        margin-left: 40px;
+        object-fit: cover;
+      }
+
+
+
+
+      .section-title {
+        font-family: "Archivo Black", sans-serif;
+        font-size: 5em;
+        margin-top: 0;
+        margin-bottom: 20px;
+        margin-left: 40px;
+        letter-spacing: -2px;
+      }
+
+      .sub-title {
+        font-family: "Lora", serif;
+        font-weight: bold;
+        font-size: 2.2em;
+        line-height: 1.2;
+        margin-top: 10px;
+        margin-bottom: 15px;
+      }
+
+      .text-block p {
+        font-size: 1.1em;
+        line-height: 1.6;
+        margin-top: 10px;
+        margin-bottom: 15px;
+      }
+
+
+
+      .polaroid {
+        background-color: white;
+        padding: 15px;
+        padding-bottom: 40px;
+      }
+
+      .photo-box {
+        height: 450px;
+        width: 100%;
+        object-fit: cover;
+      }
+
+      .photo-full {
+        width: 100%;
+        height: auto;
+        object-fit: cover;
+      }
+
+
+      .film-box {
+        background-color: #3b4b54;
+        padding: 20px;
+        margin-left: 40px;
+        margin-right: 40px;
+        margin-bottom: 40px;
+      }
+
+      .film-hole {
+        width: 20px;
+        height: 15px;
+        background-color: #f6f5f0;
+        display: inline-block;
+        margin-right: 20px;
+      }
+
+      .film-inner {
+        background-color: white;
+        padding: 15px;
+      }
+
+      .film-title {
+        font-family: "Archivo Black", sans-serif;
+        font-size: 1.8em;
+        margin-top: 10px;
+      }
+
+      .film-photo {
+        height: 350px;
+        width: 100%;
+        object-fit: cover;
+      }
+
+
+
+
+      .grid-5-photo {
+        height: 250px;
+        width: 100%;
+        object-fit: cover;
+      }
+
+
+
+
+      .center-image {
+        text-align: center;
+        height: 200px;
+      }
+
+      .object-image {
+        object-fit: contain;
+        width: 100%;
+        height: 100%;
+      }
+
+      .table-section {
+        margin-left: 40px;
+        margin-right: 40px;
+      }
+
+
+
+      th,
+      td {
+        border: 1px solid #ccc;
+        padding: 10px;
+        text-align: left;
+      }
+
+      th {
+        border-top: 2px solid black;
+        border-bottom: 2px solid black;
+        font-family: "Archivo Black", sans-serif;
+        font-size: 1.1em;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="main">
+      <nav>
+        <ul>
+         <li><a href="#home">Hannah Lin.</a></li>
+         <li><a href="#about">About Me</a></li>
+         <li><a href="#lately">Lately</a></li>
+         <li><a href="#travelling">Travelling</a></li>
+         <li><a href="#hobbies">Hobbies</a></li>
+        </ul>
+      </nav>
+
+
+
+
+
+
+      <div id="home">
+        <p class="intro-text">
+          I'm Hannah Lin -- a second year <i>Global Business and Digital Arts </i> student at the University of Waterloo. I care about how things look, how they feel, and how they work.
+        </p>
+
+        <img src="eye-photo.jpg" alt="Eyes" class="home-image" width="1120" height="400">
+
+        <h1 class="main-title">HANNAH LIN</h1>
+      </div>
+
+      <hr>
+      <div id="about">
+        <h2 class="section-title">ABOUT ME.
+        </h2>
+
+        <div class="grid-2">
+
+          <div class="text-block">
+            <img src="butterfly.PNG" alt="Butterfly" width="30" height="30" style="margin-bottom: 40px;">
+            <img src="plate.PNG" alt="License Plate" width="100" height="50" style="margin-left: 80px; margin-bottom: 30px;">
+
+            <span class="label">THEN - 2009
+            </span>
+
+            <h3 class="sub-title">THE ORDINARY<br>WE MISS.
+            </h3>
+
+            <p>Some things disappear; some memories stay. This is me at two years old, on a boat - the sea was already the point.</p>
+
+            <img src="dots.PNG" alt="Dots" width="100" height="30" style="margin-top: 20px; ">
+          </div>
+
+
+
+          <div>
+
+            <img src="baby.JPG" alt="Hannah 2009" class="photo-full" width="500" height="400">
+            <span class="caption" style="float: left;">THEN - ON THE WATER</span>
+            <span class="caption" style="float: right;">2009</span>
+            <div style="clear: both;"></div>
+          </div>
+        </div>
+        <div style="text-align: center; margin: 40px 0;">
+          <img src="comma.PNG" alt="Comma" width="20" height="30" style="margin: 0 auto;">
+        </div>
+        <hr>
+
+        <div class="grid-2">
+          <div>
+            <span class="label">NOW - 2026</span>
+            <img src="now2.JPG" alt="Hannah 2026" class="photo-full" width="500" height="600">
+          </div>
+
+          <div class="text-block">
+            <span class="label">ABOUT</span>
+
+            <h4>Hi, I'm Hannah!</h4>
+            <p>I'm an INFP, and I would describe myself as someone who is curious, observant, and always thinking about something.</p>
+            <p>I like noticing little details, understanding people, and figuring out why things are the way they are. I often find myself thinking about different possibilities and imagining what something could become.</p>
+            <p>I love exploring new ideas, discovering new places, and anything that catches my eye.</p>
+          </div>
+        </div>
+      </div>
+
+      <hr>
+
+      <div id="lately">
+        <h2 class="section-title">ME.</h2>
+        <hr>
+        <div class="lately-header">
+          <img src="star.PNG" alt="Star" width="30" height="30" class="star-icon" style="float: right; margin-right: 40px;">
+          <span class="label">LATELY RECENT PHOTOGRAPHS</span>
+          <h3 class="sub-title">Lately</h3>
+          <div style="clear: both;"></div>
+        </div>
+
+        <div class="grid-3">
+          <div>
+            <img src="photo1.JPG" alt="Night Street" class="photo-box" width="350" height="450">
+            <span class="caption">NIGHT STREET</span>
+          </div>
+          <div>
+            <img src="photo2.JPG" alt="Tree by the lake" class="photo-box" width="350" height="450">
+            <span class="caption">TREE BY THE LAKE</span>
+          </div>
+          <div>
+            <div class="polaroid">
+              <img src="photoo3.JPG" alt="Polaroid" class="photo-box" width="300" height="400">
+            </div>
+            <span class="caption">POLAROID AT THE MARINA</span>
+          </div>
+
+          <div>
+            <img src="photo4.JPG" alt="Car Selfie" class="photo-box" width="350" height="450">
+            <span class="caption">CAR SELFIE</span>
+          </div>
+          <div>
+            <img src="photo5.JPG" alt="Fishing" class="photo-box" width="350" height="450">
+            <span class="caption">FISHING, WITH THE SWAN</span>
+          </div>
+          <div>
+            <img src="photo6.JPG" alt="Dinner with friends" class="photo-box" width="350" height="450">
+            <span class="caption">DINNER WITH FRIENDS</span>
+          </div>
+        </div>
+      </div>
+
+      <hr>
+
+      <div id="travelling">
+        <h2 class="section-title">TRAVELLING.</h2>
+        <p class="intro-text" style="text-align: left;"> These are some of my favourite photographs I've taken while travelling over the past few years. I usually just shoot whatever catches my eye - whether it's a quiet street, good afternoon light, or a random corner I happened to walk past.</p>
+
+        <div class="film-box">
+          <div>
+            <div class="film-hole"></div>
+            <div class="film-hole"></div>
+            <div class="film-hole"></div>
+            <div class="film-hole"></div>
+            <div class="film-hole"></div>
+            <div class="film-hole"></div>
+            <div class="film-hole"></div>
+            <div class="film-hole"></div>
+            <div class="film-hole"></div>
+            <div class="film-hole"></div>
+          </div>
+
+
+          <div class="grid-2" style="margin: 20px 0;">
+            <div class="film-inner">
+              <img src="beijing-cctv.jpg" alt="Beijing CCTV" class="film-photo" width="500" height="350">
+              <h3 class="film-title">Beijing</h3>
+            </div>
+            <div class="film-inner">
+              <img src="belleville.PNG" alt="Belleville Swans" class="film-photo" width="500" height="350">
+              <h3 class="film-title">Belleville</h3>
+            </div>
+          </div>
+
+          <div>
+            <div class="film-hole"></div>
+            <div class="film-hole"></div>
+            <div class="film-hole"></div>
+            <div class="film-hole"></div>
+            <div class="film-hole"></div>
+            <div class="film-hole"></div>
+            <div class="film-hole"></div>
+            <div class="film-hole"></div>
+            <div class="film-hole"></div>
+            <div class="film-hole"></div>
+          </div>
+        </div>
+
+        <div style="margin-left: 40px; margin-bottom: 20px;">
+
+          <span style="float: right; font-family: 'Montserrat', sans-serif; font-size: 2em; color: #ccc; margin-right: 40px;">5</span>
+          <span class="label">BEIJING - EXPANDED</span>
+          <h3 class="sub-title">Beijing, unfolded</h3>
+          <div style="clear: both;"></div>
+        </div>
+
+        <div class="grid-5">
+          <div>
+            <img src="beijing-cctv.jpg" alt="CCTV" class="grid-5-photo" width="200" height="250">
+            <span class="caption">CCTV HEADQUARTERS</span>
+          </div>
+          <div>
+            <img src="beijing-boats.jpg" alt="Boats" class="grid-5-photo" width="200" height="250">
+            <span class="caption">BEIHAI - SWAN BOATS</span>
+          </div>
+          <div>
+            <img src="beijing-temple.jpg" alt="Temple" class="grid-5-photo" width="200" height="250">
+            <span class="caption">TEMPLE OF HEAVEN</span>
+          </div>
+          <div>
+            <img src="beijing-cbd.jpg" alt="CBD" class="grid-5-photo" width="200" height="250">
+            <span class="caption">BEIJING CBD</span>
+          </div>
+          <div>
+            <img src="beijing-forbidden.jpg" alt="Forbidden" class="grid-5-photo" width="200" height="250">
+            <span class="caption">FORBIDDEN CITY</span>
+          </div>
+        </div>
+
+
+
+
+
+        <div style="text-align: center; margin-top: 40px;">
+          <hr>
+          <span style="font-weight: bold; font-family: 'Montserrat', sans-serif; letter-spacing: 2px;">END OF ROLL</span>
+          <hr>
+        </div>
+      </div>
+
+      <hr>
+
+      <div id="hobbies">
+        <h2 class="section-title">24/7.</h2>
+        <hr>
+
+
+
+
+        <div class="grid-3">
+
+          <div class="center-image"><img src="object1.jpg" alt="1" class="object-image" width="200" height="200"></div>
+          <div class="center-image"><img src="object2.jpg" alt="2" class="object-image" width="200" height="200"></div>
+          <div class="center-image"><img src="object3.jpg" alt="3" class="object-image" width="150" height="200"></div>
+
+          <div class="center-image"><img src="object4.jpg" alt="4" class="object-image" width="200" height="200"></div>
+          <div class="center-image"><img src="object5.jpg" alt="5" class="object-image" width="200" height="200"></div>
+          <div class="center-image"><img src="object6.jpg" alt="6" class="object-image" width="150" height="200"></div>
+
+          <div class="center-image"><img src="object7.jpg" alt="7" class="object-image" width="200" height="200"></div>
+          <div class="center-image"><img src="object8.jpg" alt="8" class="object-image" width="200" height="200"></div>
+          <div class="center-image"><img src="object9.jpg" alt="9" class="object-image" width="200" height="150"></div>
+
+          <div class="center-image"><img src="object10.jpg" alt="10" class="object-image" width="250" height="100"></div>
+          <div class="center-image"></div>
+          <div class="center-image"><img src="object11.jpg" alt="11" class="object-image" width="200" height="120"></div>
+        </div>
+      </div>
+
+      <hr>
+
+      <div class="table-section" id="contact">
+        <h3>My Favorite Things</h3>
+        <table>
+          <tr>
+            <th>Category</th>
+            <th>Favorite Item</th>
+          </tr>
+          <tr>
+            <td>Food</td>
+            <td>Salmon Sushi</td>
+          </tr>
+          <tr>
+            <td>Drink</td>
+            <td>Iced Coffee</td>
+          </tr>
+        </table>
+
+        <p style="font-family: 'Montserrat', sans-serif; font-size: 0.9em;">
+          <strong>Contact:</strong> <a href="mailto:h292lin@uwaterloo.ca">h292lin@uwaterloo.ca</a>
+        </p>
+        <p style="font-family: 'Montserrat', sans-serif; font-size: 0.9em;">
+
+          <strong>Reference:</strong> <a href="https://www.w3schools.com/css/" target="_blank">https://www.w3schools.com</a>
+        </p>
+      </div>
+
+
+
+    </div>
+
+  </body>
+</html>
+
+
+
+
+<!--AI ASSISTANCE DISCLOSURE  Tool: ChatGPT
+      
+      Used AI for the following troubleshooting and learning purposes:
+      1. Layout & Debugging: Learned how to fix overlapping text/divs using `grid-template-columns`, and using `float` / `clear: both` to align inline elements.
+      2. Image Bugs: Learned to apply `object-fit: cover` and `object-fit: contain` to fix compressed or distorted images.
+      3. Unfamiliar Tags: Learned how to structure HTML tables (`tr`, `th`, `td`) and use inline tags like `strong` and `a:hover`.-->
